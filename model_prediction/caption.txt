@@ -1,0 +1,17 @@
+egodex_clean:
+roll a lint roller on a blue cloth
+
+davis_carturn:
+a silver car follows the road and slowly turns to the right
+
+davis_flamingo:
+a flamingo dips its beak into the water while walking to the right
+
+egodex_picknplace:
+put yellow toy in blue bowl
+
+hot3d_keyboard:
+slide the black keyboard toward the person
+
+hot3d_rotatebowl:
+move and rotate wooden bowl with fruits on the table

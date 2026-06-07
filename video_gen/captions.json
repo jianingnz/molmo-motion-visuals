@@ -1,0 +1,71 @@
+{
+  "cogvideo_raw_frames": {
+    "davis__flamingo": {
+      "caption": "a flamingo dips its beak into the water while walking to the right",
+      "gifs": {
+        "cogvideo": "0_davis__flamingo__cogvideo.gif",
+        "das": "0_davis__flamingo__das.gif",
+        "wan14b": "0_davis__flamingo__wan14b.gif"
+      },
+      "things to notice": {
+        "cogvideo": "flamingo not walking to the right",
+        "das": "good",
+        "wan14b": "flamingo not dipping its beak into the water"
+      }
+    },
+    "hot3d__clip-003020_obj0_s023_e056": {
+      "caption": "take the round light brown plate from the table",
+      "gifs": {
+        "cogvideo": "0_hot3d__clip-003020_obj0_s023_e056__cogvideo.gif",
+        "das": "1_hot3d__clip-003020_obj0_s023_e056__das.gif",
+        "wan14b": "1_hot3d__clip-003020_obj0_s023_e056__wan14b.gif"
+      },
+      "things to notice": {
+        "cogvideo": "putting the plate down on the table",
+        "das": "good",
+        "wan14b": "putting the plate down on the table"
+      }
+    },
+    "stereo4d__Lc0RWV0j-nw_101835169": {
+      "caption": "a person rides an escalator up to the second floor",
+      "gifs": {
+        "cogvideo": "stereo4d__Lc0RWV0j-nw_101835169__cogvideo.gif",
+        "das": "stereo4d__Lc0RWV0j-nw_101835169__das.gif",
+        "wan14b": "stereo4d__Lc0RWV0j-nw_101835169__wan14b.gif"
+      },
+      "things to notice": {
+        "cogvideo": "person still",
+        "das": "good",
+        "wan14b": "person going down and escalator still"
+      }
+    }
+  },
+  "cogvideo_raw_frames_picks": {
+    "davis__pigs": {
+      "caption": "little pigs walks to the big pig",
+      "gifs": {
+        "cogvideo": "davis__pigs__cogvideo.gif",
+        "das": "davis__pigs__das.gif",
+        "wan14b": "davis__pigs__wan14b.gif"
+      },
+      "things to notice": {
+        "cogvideo": "pigs not walking to the big pig",
+        "das": "good",
+        "wan14b": "big pigs move and little pigs not walking to the big pig"
+      }
+    },
+    "hot3d__clip-002156_obj3_s126_e149": {
+      "caption": "pick up the red spatula from the plate",
+      "gifs": {
+        "cogvideo": "hot3d__clip-002156_obj3_s126_e149__cogvideo.gif",
+        "das": "hot3d__clip-002156_obj3_s126_e149__das.gif",
+        "wan14b": "hot3d__clip-002156_obj3_s126_e149__wan14b.gif"
+      },
+      "things to notice": {
+        "cogvideo": "hallucinating heavily",
+        "das": "good",
+        "wan14b": "not picking up the red spatula"
+      }
+    }
+  }
+}

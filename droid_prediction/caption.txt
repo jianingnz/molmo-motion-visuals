@@ -1,0 +1,11 @@
+towel:
+take cloth out of container
+
+pot_lid:
+move lid on pot
+
+hang_cloth:
+hang the cloth
+
+pick_toy:
+move white object into container
